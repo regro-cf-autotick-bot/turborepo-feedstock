@@ -1,5 +1,5 @@
 context:
-  version: "2.10.0"
+  version: "2.10.4"
 
 package:
   name: turborepo
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/vercel/turborepo/archive/v${{ version }}.tar.gz
-  sha256: 0d1449fcf19af574e369a0e7dd6b9f4c033385c8df23e399447c454ab12d53c6
+  sha256: a00e488ad9c6b3771dbd7ad5d7c407392d3a66ec65db5f257a7d96926392da19
 
 build:
   number: 0
